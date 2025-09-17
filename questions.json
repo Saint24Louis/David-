@@ -1,0 +1,32 @@
+[
+    {
+        "question": "Which of the following is used for separating immiscible liquids?",
+        "options": [
+            "Steam Distillation",
+            "Filtration",
+            "Simple Distillation",
+            "Fractional distillation"
+        ],
+        "answer": "Steam Distillation"
+    },
+    {
+        "question": "The technique used to purify volatile solids is:",
+        "options": [
+            "Crystallization",
+            "Distillation",
+            "Sublimation",
+            "Chromatography"
+        ],
+        "answer": "Sublimation"
+    },
+    {
+        "question": "Paper chromatography separates substances based on",
+        "options": [
+            "Solubility and adsorption",
+            "Melting point",
+            "Boiling point",
+            "Density"
+        ],
+        "answer": "Solubility and adsorption"
+    }
+]
